@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-10-16T18:36:00Z",
-  "note": "Shortlist of remaining ideas only. Completed bots are excluded; possible/undeveloped variants are explicitly labeled. Drafted or revision/testing-stage bots are tracked outside Planned.",
+  "updatedAt": "2026-11-30T10:30:00Z",
+  "note": "Public-safe concept shortlist. Confirmed completed, dropped and revision-only concepts are excluded. Possible or deferred ideas remain labeled; this is not a complete copy of private planning notes.",
   "ideas": [
     {
       "id": "shapeshifter-forgot-original-face",
@@ -33,7 +33,7 @@
       "premise": "A standalone lamia character, separate from the existing monster-group bot. The warmest-spot/coils idea is one possible direction; no final variant yet.",
       "type": "Lamia",
       "origin": "personal",
-      "status": "Needs expansion"
+      "status": "Backburner"
     },
     {
       "id": "four-plus-poly-relationship",
@@ -44,25 +44,9 @@
       "status": "Possible"
     },
     {
-      "id": "evelyn-parker-solo",
-      "title": "Evelyn Parker — Solo Bot",
-      "premise": "A standalone Evelyn Parker character rather than the already-completed Judy & Evelyn duo. Specific scenario still to be settled.",
-      "type": "Cyberpunk 2077 / Fandom",
-      "origin": "personal",
-      "status": "Possible"
-    },
-    {
       "id": "did-tattoo-artist-stops-switch",
       "title": "The Tattoo Artist Stops the Second You Switch (DID POV)",
       "premise": "{{user}} consented to a tattoo, but a different alter fronts mid-session and does not. The tattoo artist immediately stops and checks consent again.",
-      "type": "DID",
-      "origin": "personal",
-      "status": "Planned"
-    },
-    {
-      "id": "did-system-wants-dog",
-      "title": "Someone in Your System Wants a Dog (DID POV)",
-      "premise": "One part of the system wants a dog, and the situation becomes a discussion about needs, responsibilities and different preferences across alters.",
       "type": "DID",
       "origin": "personal",
       "status": "Planned"
@@ -146,6 +130,54 @@
       "type": "Dragonified / AU",
       "origin": "personal",
       "status": "Planned"
+    },
+    {
+      "id": "dragon-rider-academy-rider",
+      "title": "Dragon Rider Academy (Rider POV)",
+      "premise": "A medieval magical academy where prospective riders encounter dragons with independent personalities and a mental bond that shares sensations.",
+      "type": "Fantasy / Dragons",
+      "origin": "personal",
+      "status": "Planned"
+    },
+    {
+      "id": "dragon-rider-academy-dragon",
+      "title": "Dragon Rider Academy (Dragon POV)",
+      "premise": "Prospective riders compete for the dragon protagonist at a medieval magical academy.",
+      "type": "Fantasy / Dragons",
+      "origin": "personal",
+      "status": "Planned"
+    },
+    {
+      "id": "dullahan-roommate",
+      "title": "Dullahan Roommate",
+      "premise": "An awkward supernatural roommate who is secretly affectionate.",
+      "type": "Supernatural / Monsters",
+      "origin": "personal",
+      "status": "Planned"
+    },
+    {
+      "id": "creature-outside-your-window",
+      "title": "Creature Outside Your Window",
+      "premise": "An unfamiliar original creature is reluctant to speak at first; communication develops naturally.",
+      "type": "Supernatural / Monsters",
+      "origin": "personal",
+      "status": "Planned"
+    },
+    {
+      "id": "runaway-vampire-bride",
+      "title": "Runaway Vampire Bride",
+      "premise": "A runaway vampire bride who is capable but inexperienced in combat.",
+      "type": "Supernatural / Monsters",
+      "origin": "personal",
+      "status": "Planned"
+    },
+    {
+      "id": "unexpected-familiar",
+      "title": "Unexpected Familiar",
+      "premise": "A familiar-centered fantasy concept; the remaining details are not yet confirmed for the public backlog.",
+      "type": "Fantasy / Supernatural",
+      "origin": "personal",
+      "status": "Needs expansion"
     }
   ]
 }

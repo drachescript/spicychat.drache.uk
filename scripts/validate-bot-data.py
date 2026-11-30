@@ -190,7 +190,12 @@ for bot_id, row in stats_by_id.items():
 # The latest automatic history snapshot should be a complete copy of active stats.
 if snapshots:
     latest = snapshots[-1]
-    if isinstance(latest, dict) and latest.get("source") == "github-public-updater":
+    # A manual import can add bots after the last automatic observation. The
+    # next automatic update must contain every active ID; older snapshots must
+    # remain intact rather than being retroactively rewritten.
+    if (isinstance(latest, dict) and latest.get("source") == "github-public-updater"
+            and (docs["stats"].get("source") == "github-public-updater"
+                 or str(latest.get("capturedAt", "")) >= str(docs["stats"].get("capturedAt", "")))):
         latest_ids = set(ids(latest.get("bots", []), "bot-history.latest.bots"))
         if latest_ids != active_ids:
             err(

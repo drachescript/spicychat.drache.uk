@@ -222,10 +222,14 @@ def normalize_avatar_url(value) -> str | None:
 def date_only(value: str | None, fallback: str) -> str:
     raw = str(value or fallback).strip()
     try:
-        parsed = datetime.fromisoformat(raw.replace("Z", "+00:00"))
+        if re.fullmatch(r"\d{10}|\d{13}", raw):
+            timestamp = int(raw) / (1000 if len(raw) == 13 else 1)
+            parsed = datetime.fromtimestamp(timestamp, tz=timezone.utc)
+        else:
+            parsed = datetime.fromisoformat(raw.replace("Z", "+00:00"))
         return parsed.date().isoformat()
-    except ValueError:
-        return raw[:10] if re.match(r"^\d{4}-\d{2}-\d{2}", raw) else fallback[:10]
+    except (ValueError, OverflowError, OSError):
+        return fallback[:10]
 
 
 def auto_add_public_bots(
@@ -971,6 +975,10 @@ def process_updates(
             # Appearing on the public creator profile is enough to confirm public visibility.
             visibility_changed = False
             old_visibility = row.get("visibility", "unknown")
+            if observed["source"] in PUBLIC_DISCOVERY_SOURCES and bot.get("visibility") != "public":
+                bot["visibility"] = "public"
+                bot["visibilitySource"] = observed["source"]
+                bots_changed = True
             if observed["source"] in PUBLIC_DISCOVERY_SOURCES and old_visibility != "public":
                 row["visibility"] = "public"
                 visibility_changed = True
@@ -1143,7 +1151,12 @@ def process_updates(
         new_discoveries.append(item)
         discoveries_changed = True
 
-    meaningful_stats_change = bool(changed_bot_ids or auto_added_bots)
+    # Record a complete automatic snapshot after a manual catalog import, even
+    # if no public metrics changed on this run.
+    latest_snapshot = (history_doc.get("snapshots") or [{}])[-1]
+    latest_ids = {row.get("id") for row in latest_snapshot.get("bots", [])}
+    current_ids = {row.get("id") for row in new_rows}
+    meaningful_stats_change = bool(changed_bot_ids or auto_added_bots or latest_ids != current_ids)
     if meaningful_stats_change:
         stats_doc["schemaVersion"] = max(int(stats_doc.get("schemaVersion", 2)), 2)
         stats_doc["capturedAt"] = now
