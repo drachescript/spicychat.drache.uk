@@ -5225,6 +5225,15 @@
       "value": 1000,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-01T02:59:54Z",
+      "botId": "35a4788f-5e20-4a44-8ace-0c519f134a7f",
+      "botName": "Game Night Crew",
+      "type": "milestone",
+      "value": 500,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
