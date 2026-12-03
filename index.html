@@ -29,6 +29,10 @@
     .home-project-grid .project-archive:after { background: var(--gold); }
     .home-project-grid .project-guides:after { background: var(--green); }
     .home-bot-card { min-height: 205px; }
+    .home-support, #report-issue { scroll-margin-top: 82px; }
+    .home-support .feature-card { min-height: 0; }
+    .home-support .feature-card h3 { font-size: clamp(22px,2.4vw,28px); }
+    .home-support .feature-card p + p { margin-top: 10px; }
     @media(max-width:820px) {
       .home-project-grid { grid-template-columns: minmax(0,1fr); }
       .home-project-grid .feature-card { min-height: 0; }
@@ -48,6 +52,7 @@
     <nav class="top-nav" aria-label="Main navigation">
       <a class="active" href="./" aria-current="page">Home</a>
       <a href="#projects">Projects</a>
+      <a href="#about">About &amp; support</a>
       <a href="./chatbots/">Chatbots</a>
       <a href="./chatbots/stats/">Stats</a>
       <a href="./requests/">Requests</a>
@@ -65,6 +70,7 @@
         <div class="hero-actions">
           <a class="button button-primary" href="#projects">Explore projects <span>↓</span></a>
           <a class="button button-secondary" href="./chatbots/">Browse chatbots <span>→</span></a>
+          <a class="button button-secondary" href="https://discord.gg/XTMdWvuVSU" target="_blank" rel="noopener noreferrer">Join my Discord <span>↗</span></a>
         </div>
       </div>
     </div>
@@ -125,6 +131,37 @@
     </div>
   </section>
 
+  <section class="section shell home-overview home-support" id="about" aria-labelledby="about-heading">
+    <div class="section-heading wide-heading">
+      <div><p class="section-kicker">About &amp; support</p><h2 id="about-heading">More than one project.</h2></div>
+      <p>Independent community projects built to make SpicyChat easier to use, create for and understand.</p>
+    </div>
+    <div class="feature-grid home-project-grid">
+      <article class="feature-card">
+        <div class="feature-copy">
+          <span class="feature-label">About the projects</span>
+          <h3>How they fit together.</h3>
+          <p>QoL improves the everyday SpicyChat experience through optional browser and Android features. Creator Tools is a separate workspace for managing creations, drafts and collaboration. The Archive preserves publicly available creation records, while the Guides help users and creators understand SpicyChat's features.</p>
+          <p>Each project can be used independently. These are unofficial community projects, not products of or affiliated with SpicyChat.</p>
+        </div>
+      </article>
+      <article class="feature-card" id="report-issue">
+        <div class="feature-copy">
+          <span class="feature-label">Feedback &amp; support</span>
+          <h3>Report an issue.</h3>
+          <p>Found a bug, have a feature suggestion or need help with one of my projects? Join my Discord or use the relevant project thread in the official SpicyChat server.</p>
+          <p>For bug reports, include the project name, version, browser or device, steps to reproduce and what you expected to happen. Screenshots are welcome, but remove private chats, account details and other sensitive information before sharing.</p>
+          <div class="inline-links">
+            <a href="https://discord.gg/XTMdWvuVSU" target="_blank" rel="noopener noreferrer">My Discord ↗</a>
+            <a href="https://discord.com/channels/1108377954389594236/1535324675524137121" target="_blank" rel="noopener">QoL thread ↗</a>
+            <a href="https://discord.com/channels/1108377954389594236/1575808885573423218" target="_blank" rel="noopener">Creator Tools thread ↗</a>
+            <a href="https://github.com/drachescript/spicychat-qol-extension/issues" target="_blank" rel="noopener">QoL GitHub issues ↗</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
   <section class="section shell home-overview compact-section" id="bots" aria-labelledby="bots-heading">
     <div class="section-heading wide-heading">
       <div><p class="section-kicker">My creations</p><h2 id="bots-heading">My chatbots.</h2></div>
@@ -151,6 +188,8 @@
   <span class="footer-links">
     <a href="./chatbots/">Chatbots</a>
     <a href="./changelog/">Changelog</a>
+    <a href="#report-issue">Report an issue</a>
+    <a href="https://discord.gg/XTMdWvuVSU" target="_blank" rel="noopener noreferrer">Discord</a>
     <a href="https://spicychatqol.drache.uk/" target="_blank" rel="noopener">QoL</a>
     <a href="https://spicychat-creatortools.drache.uk/" target="_blank" rel="noopener">Creator Tools</a>
     <a href="https://spicychatarchive.drache.uk/" target="_blank" rel="noopener">Archive</a>
