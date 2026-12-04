@@ -5252,6 +5252,33 @@
       "value": 250,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-04T21:07:40Z",
+      "botId": "b8e1e787-8d7f-4153-8da9-40d57368ddd3",
+      "botName": "Friend Group",
+      "type": "milestone",
+      "value": 5000,
+      "approximate": false,
+      "source": "typesense"
+    },
+    {
+      "at": "2026-12-04T21:07:40Z",
+      "botId": "3fce780b-59fa-4c8f-9189-13eb6311ecc0",
+      "botName": "Diana & Koriand'r",
+      "type": "milestone",
+      "value": 100,
+      "approximate": false,
+      "source": "typesense"
+    },
+    {
+      "at": "2026-12-04T21:07:40Z",
+      "botId": "43c73c72-432d-4eeb-8615-a0a519cf7683",
+      "botName": "Zenin Clan",
+      "type": "milestone",
+      "value": 2500,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
