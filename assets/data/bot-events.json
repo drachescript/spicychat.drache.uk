@@ -5297,6 +5297,15 @@
       "value": 100,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-06T22:01:48Z",
+      "botId": "b8e1e787-8d7f-4153-8da9-40d57368ddd3",
+      "botName": "Friend Group",
+      "type": "milestone",
+      "value": 10000,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
