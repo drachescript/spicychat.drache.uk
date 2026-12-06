@@ -5288,6 +5288,15 @@
       "value": 1000,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-06T13:52:29Z",
+      "botId": "1ae3557d-f308-4755-ade8-0ad9897c27bb",
+      "botName": "J.A.R.V.I.S.",
+      "type": "milestone",
+      "value": 100,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
