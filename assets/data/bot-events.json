@@ -5306,6 +5306,24 @@
       "value": 10000,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-07T16:02:24Z",
+      "botId": "26f0e580-59a8-4a9e-aee1-05dcb314a283",
+      "botName": "Liora Ash",
+      "type": "milestone",
+      "value": 500,
+      "approximate": false,
+      "source": "typesense"
+    },
+    {
+      "at": "2026-12-07T16:02:24Z",
+      "botId": "dd422bcb-0e92-4166-b483-72b36edcfcbd",
+      "botName": "Mira",
+      "type": "milestone",
+      "value": 1000,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
