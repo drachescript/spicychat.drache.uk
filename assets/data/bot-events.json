@@ -5324,6 +5324,15 @@
       "value": 1000,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-08T05:21:39Z",
+      "botId": "c7e2d7d6-1ab9-41b8-b6aa-5a5080173bb3",
+      "botName": "Darla Yoo",
+      "type": "milestone",
+      "value": 250,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
