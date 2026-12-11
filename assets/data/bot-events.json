@@ -5360,6 +5360,15 @@
       "value": 1000,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-11T06:05:07Z",
+      "botId": "3fce780b-59fa-4c8f-9189-13eb6311ecc0",
+      "botName": "Diana & Koriand'r",
+      "type": "milestone",
+      "value": 250,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
