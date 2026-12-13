@@ -5387,6 +5387,15 @@
       "value": 500,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-13T22:09:11Z",
+      "botId": "719582fa-603c-4904-8805-632c094a500b",
+      "botName": "Sabine Crowe",
+      "type": "milestone",
+      "value": 2500,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
