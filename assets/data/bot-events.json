@@ -5396,6 +5396,15 @@
       "value": 2500,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-14T10:09:33Z",
+      "botId": "e654d057-f51e-4b29-97e8-f59e95aa147b",
+      "botName": "Evelyn Hart",
+      "type": "milestone",
+      "value": 10000,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
