@@ -29,6 +29,23 @@
     .home-project-grid .project-archive:after { background: var(--gold); }
     .home-project-grid .project-guides:after { background: var(--green); }
     .home-bot-card { min-height: 205px; }
+    .home-qol { scroll-margin-top: 96px; padding-top: 0; padding-bottom: 36px; }
+    .home-qol .feature-card { min-height: 0; }
+    .qol-intro { position: relative; z-index: 1; max-width: 940px; }
+    .qol-intro p + p { margin-top: 10px; }
+    .qol-feature-grid, .qol-platform-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 12px; position: relative; z-index: 1; }
+    .qol-feature-grid { margin-top: 22px; }
+    .qol-platform-grid { margin-top: 12px; grid-template-columns: repeat(2,minmax(0,1fr)); }
+    .qol-mini { min-width: 0; padding: 17px; border: 1px solid var(--line); border-radius: 13px; background: var(--panel); }
+    .qol-mini h4 { margin: 0 0 7px; font-size: 15px; letter-spacing: -.015em; }
+    .qol-mini ul { margin: 0; padding-left: 18px; color: var(--soft); font-size: 13px; line-height: 1.65; }
+    .qol-mini .inline-links { margin-top: 12px; gap: 12px; }
+    .qol-platform-title { position: relative; z-index: 1; margin: 25px 0 0; font-size: 20px; letter-spacing: -.025em; }
+    .qol-feedback { position: relative; z-index: 1; margin-top: 22px; border-top: 1px solid var(--line); padding-top: 20px; }
+    .qol-feedback .inline-links { margin-top: 12px; }
+    .qol-mini a:focus-visible, .home-qol a:focus-visible { outline: 2px solid var(--blue); outline-offset: 4px; border-radius: 4px; }
+    @media(max-width:820px) { .qol-feature-grid { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+    @media(max-width:620px) { .qol-feature-grid, .qol-platform-grid { grid-template-columns: minmax(0,1fr); } .home-qol { scroll-margin-top: 142px; } }
     .home-support, #report-issue { scroll-margin-top: 82px; }
     .home-support .feature-card { min-height: 0; }
     .home-support .feature-card h3 { font-size: clamp(22px,2.4vw,28px); }
@@ -90,10 +107,11 @@
         <div class="feature-copy">
           <span class="feature-label">Browser extension + Android</span>
           <h3>SpicyChat QoL</h3>
-          <p>Open-source quality-of-life improvements for SpicyChat, including customization, chat and bot management, creator tools and other optional features. Downloads, dev builds and changelogs are on the QoL site.</p>
+          <p>An open-source toolkit with optional chat, discovery, creator and interface improvements. Available as a browser extension, dedicated Android app and experimental Custom/Lite build.</p>
           <div class="inline-links">
             <a href="https://spicychatqol.drache.uk/" target="_blank" rel="noopener">Open QoL site ↗</a>
-            <a href="https://discord.com/channels/1108377954389594236/1535324675524137121" target="_blank" rel="noopener">Dev thread ↗</a>
+            <a href="#qol">Features &amp; platforms ↓</a>
+            <a href="https://discord.com/channels/1108377954389594236/1535324675524137121" target="_blank" rel="noopener noreferrer">SpicyChat Discord thread ↗</a>
           </div>
         </div>
       </article>
@@ -129,6 +147,61 @@
         </div>
       </article>
     </div>
+  </section>
+
+  <section class="section shell home-qol" id="qol" aria-labelledby="qol-heading">
+    <div class="section-heading wide-heading">
+      <div><p class="section-kicker">My main development project</p><h2 id="qol-heading">More about SpicyChat QoL.</h2></div>
+      <p>Make SpicyChat work the way you want. Enable only the features you need.</p>
+    </div>
+    <article class="feature-card">
+      <div class="qol-intro">
+        <span class="feature-label">Open source since v0.2</span>
+        <h3>From small tweaks to a full toolkit.</h3>
+        <p>I started working on QoL around June 26, 2026, because there were a bunch of small things on SpicyChat that annoyed me or that I wished existed. I kept adding stuff, and it kinda turned into a full quality-of-life toolkit.</p>
+        <p>Pretty much everything is optional. These are some of the main features; the dedicated QoL website has the full feature list, settings, downloads and changelogs.</p>
+        <div class="hero-actions">
+          <a class="button button-primary" href="https://spicychatqol.drache.uk/" target="_blank" rel="noopener noreferrer">Full QoL website ↗</a>
+          <a class="button button-secondary" href="https://github.com/drachescript/spicychat-qol-extension" target="_blank" rel="noopener noreferrer">View source on GitHub ↗</a>
+        </div>
+      </div>
+      <div class="qol-feature-grid" aria-label="Main QoL features">
+        <section class="qol-mini"><h4>Discovery &amp; filtering</h4><ul><li>Block or hide bots by bot, name, creator, tags or words</li><li>Recently Seen and hide/dim opened bots</li><li>Better search, sorting, filtering, card density and bot comparison</li></ul></section>
+        <section class="qol-mini"><h4>Organization &amp; Personas</h4><ul><li>Favorites, favorite creators and bot organization</li><li>Persona detection, switching, backup and organization</li><li>Per-character chat history and quick new chats</li></ul></section>
+        <section class="qol-mini"><h4>Writing &amp; roleplay</h4><ul><li>OOC messages and saved OOC presets</li><li>Saved Text, Reply Instructions and Chat Nudges</li><li>RP Format Repair</li></ul></section>
+        <section class="qol-mini"><h4>Chat &amp; memory</h4><ul><li>Generation profiles, timestamps and generation details</li><li>Bulk Memory Manager</li><li>Extra chat controls and shortcuts</li></ul></section>
+        <section class="qol-mini"><h4>Creator &amp; backup tools</h4><ul><li>Lorebook, Persona and bot-creation helpers</li><li>Local backups and import/export</li></ul></section>
+        <section class="qol-mini"><h4>Interface &amp; performance</h4><ul><li>UI cleanup and customization</li><li>Auto-AFK and performance improvements</li><li>S.AI Toolkit compatibility</li></ul></section>
+      </div>
+      <h4 class="qol-platform-title">Choose your platform.</h4>
+      <div class="qol-platform-grid">
+        <section class="qol-mini">
+          <h4>Desktop browser extension</h4>
+          <p>Install QoL on Chrome, compatible Chromium browsers or Firefox. Enable the optional features you want after installation.</p>
+          <div class="inline-links"><a href="https://chromewebstore.google.com/detail/jdbhnaohfjnmkfpfddnjilmpaemkmabh" target="_blank" rel="noopener noreferrer">Chrome Web Store ↗</a><a href="https://addons.mozilla.org/en-US/firefox/addon/dragonscript-spicychat-qol-dev/" target="_blank" rel="noopener noreferrer">Firefox Add-ons ↗</a></div>
+        </section>
+        <section class="qol-mini">
+          <h4>Android · Dedicated app</h4>
+          <p>Using Chrome on Android? Mobile Chrome does not support the normal QoL extension. The dedicated, open-source Android app includes compatible QoL features and extra mobile controls. QoL and APK updates are separate and can be checked in Android Settings within the app. Firefox for Android is also an option.</p>
+          <div class="inline-links"><a href="https://spicychatqol.drache.uk/android/" target="_blank" rel="noopener noreferrer">Android APK &amp; installation ↗</a><a href="https://addons.mozilla.org/en-US/firefox/addon/dragonscript-spicychat-qol-dev/" target="_blank" rel="noopener noreferrer">Firefox extension ↗</a></div>
+        </section>
+        <section class="qol-mini">
+          <h4>iPhone &amp; iPad · Experimental</h4>
+          <p>No dedicated iOS app. You can try the Firefox extension through Orion Browser by Kagi by enabling Firefox extensions in Orion Settings. Its extension support is experimental, so some features might not work.</p>
+          <div class="inline-links"><a href="https://addons.mozilla.org/en-US/firefox/addon/dragonscript-spicychat-qol-dev/" target="_blank" rel="noopener noreferrer">Firefox extension for Orion ↗</a></div>
+        </section>
+        <section class="qol-mini">
+          <h4>Custom / Lite · Experimental early access</h4>
+          <p>Choose only the features you want, generate a custom build and save or share your selection. Currently Chrome/Brave only; Firefox Custom is not ready. Back up your settings before experimenting.</p>
+          <div class="inline-links"><a href="https://spicychatqol.drache.uk/lite/" target="_blank" rel="noopener noreferrer">Build your own QoL ↗</a></div>
+        </section>
+      </div>
+      <div class="qol-feedback">
+        <h4 class="qol-platform-title" style="margin-top:0">Feedback &amp; ideas welcome.</h4>
+        <p>If something on SpicyChat annoys you, takes too many clicks or could work better, feel free to suggest it. Bug reports are welcome too. I can't promise I'll add everything, but I'm interested in what people would actually find useful :D</p>
+        <div class="inline-links"><a href="https://discord.gg/XTMdWvuVSU" target="_blank" rel="noopener noreferrer">My Discord ↗</a><a href="https://discord.com/channels/1108377954389594236/1535324675524137121" target="_blank" rel="noopener noreferrer">SpicyChat Discord thread ↗</a><a href="#report-issue">Report an issue →</a></div>
+      </div>
+    </article>
   </section>
 
   <section class="section shell home-overview home-support" id="about" aria-labelledby="about-heading">
