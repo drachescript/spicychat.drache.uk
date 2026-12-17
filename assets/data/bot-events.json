@@ -5405,6 +5405,15 @@
       "value": 10000,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-17T23:47:41Z",
+      "botId": "e39db94b-ee4e-4bb8-b46c-0d28637b8d4b",
+      "botName": "Eleanor Rowley",
+      "type": "milestone",
+      "value": 500,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
