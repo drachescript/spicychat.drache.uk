@@ -5414,6 +5414,15 @@
       "value": 500,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-19T18:42:49Z",
+      "botId": "a9b6cec6-a5d8-489e-929b-acc678c14dec",
+      "botName": "Seraphine Vale",
+      "type": "milestone",
+      "value": 5000,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
