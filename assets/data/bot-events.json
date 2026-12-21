@@ -5450,6 +5450,24 @@
       "value": 500,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-21T16:01:09Z",
+      "botId": "1ae3557d-f308-4755-ade8-0ad9897c27bb",
+      "botName": "J.A.R.V.I.S.",
+      "type": "milestone",
+      "value": 250,
+      "approximate": false,
+      "source": "typesense"
+    },
+    {
+      "at": "2026-12-21T16:01:09Z",
+      "botId": "95de7ca2-a625-4953-a03a-cc80cb910e78",
+      "botName": "F.R.I.D.A.Y.",
+      "type": "milestone",
+      "value": 1000,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
