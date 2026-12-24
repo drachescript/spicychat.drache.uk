@@ -2193,20 +2193,21 @@
     {
       "id": "ea38765e-cd69-4aa1-a004-e86942046b43",
       "name": "Oswald Cobblepot",
-      "publicSinceAt": "2026-12-24T00:41:34Z",
-      "publicSinceAccuracy": "first-observed",
-      "publicSinceSource": "typesense",
+      "publicSinceAt": "2026-12-24T00:31:42+00:00",
+      "publicSinceAccuracy": "confirmed",
+      "publicSinceSource": "spicychat-approval-email",
       "firstPublicObservedAt": "2026-12-24T00:41:34Z",
       "previousNonPublicObservedAt": null,
       "baselineAt": "2026-12-24T00:41:34Z",
       "messagesAtBaseline": 0,
       "messagesDisplayAtBaseline": "0",
       "messagesApproximateAtBaseline": false,
-      "baselineAccuracy": "same-observation",
-      "baselineLagMinutes": 0,
+      "baselineAccuracy": "after-public",
+      "baselineLagMinutes": 10,
       "baselineSource": "typesense",
-      "accuracy": "first-observed",
-      "source": "typesense"
+      "accuracy": "confirmed",
+      "source": "spicychat-approval-email",
+      "notes": "Public time confirmed from the SpicyChat approval email. The message baseline is the first saved stats point after approval, so the since-public message gain is a minimum."
     }
   ]
 }
