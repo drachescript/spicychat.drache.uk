@@ -5529,6 +5529,15 @@
       "value": 250,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-26T20:21:49Z",
+      "botId": "ea38765e-cd69-4aa1-a004-e86942046b43",
+      "botName": "Oswald Cobblepot",
+      "type": "milestone",
+      "value": 100,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
