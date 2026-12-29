@@ -5538,6 +5538,15 @@
       "value": 100,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-29T03:10:50Z",
+      "botId": "3bfa76cb-11e7-45f9-b122-7dcb0dba1003",
+      "botName": "Vera Halden",
+      "type": "milestone",
+      "value": 1000,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
