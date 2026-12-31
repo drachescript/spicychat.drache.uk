@@ -5565,6 +5565,24 @@
       "value": 1000,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-31T18:03:12Z",
+      "botId": "3caf7d05-f74a-4cf0-bb28-9b8e67a0de47",
+      "botName": "Veloria",
+      "type": "milestone",
+      "value": 5000,
+      "approximate": false,
+      "source": "typesense"
+    },
+    {
+      "at": "2026-12-31T18:03:12Z",
+      "botId": "879971fb-ab6a-4ccc-b94e-60704ec52a2f",
+      "botName": "Spider Lady",
+      "type": "milestone",
+      "value": 10000,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
