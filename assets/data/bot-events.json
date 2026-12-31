@@ -5556,6 +5556,15 @@
       "value": 2500,
       "approximate": false,
       "source": "typesense"
+    },
+    {
+      "at": "2026-12-31T09:47:13Z",
+      "botId": "bb107274-bf89-43de-bee1-6269f373494a",
+      "botName": "Matilda Wilde",
+      "type": "milestone",
+      "value": 1000,
+      "approximate": false,
+      "source": "typesense"
     }
   ]
 }
